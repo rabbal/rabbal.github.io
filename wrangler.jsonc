@@ -1,0 +1,10 @@
+{
+  "name": "rabbal-github-io",
+  "compatibility_date": "2026-12-03",
+  "build": {
+    "command": "JEKYLL_ENV=production bundle exec jekyll build"
+  },
+  "assets": {
+    "directory": "./_site"
+  }
+}
